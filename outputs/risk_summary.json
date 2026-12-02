@@ -1,0 +1,17 @@
+{
+  "dataset_name": "Personal Loan Default Risk & Credit Score (CIBIL) \u2014 2026",
+  "dataset_url": "https://www.kaggle.com/datasets/mansiaggarwal88/india-personal-loan-default-risk-cibil-2026",
+  "total_borrowers": 25000,
+  "total_defaults": 1535,
+  "overall_default_rate": 0.0614,
+  "total_loan_exposure_inr": 3961431000,
+  "defaulted_loan_exposure_inr": 281053000,
+  "estimated_portfolio_loss_inr": 159382050.0,
+  "avg_cibil_score": 615.3,
+  "missing_values_by_column": {
+    "bank_account_vintage_years": 375,
+    "existing_emi_monthly_inr": 500,
+    "num_credit_inquiries_last_6m": 250
+  },
+  "duplicate_applicant_ids": 0
+}

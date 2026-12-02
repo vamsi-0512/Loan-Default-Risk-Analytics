@@ -1,0 +1,4 @@
+model,roc_auc,pr_auc,gini,ks_statistic,brier_score,precision_at_12pct,recall_at_12pct,f1_at_12pct,tp,fp,tn,fn
+Logistic Regression,0.8725,0.391,0.745,0.5934,0.0457,0.2909,0.6547,0.4028,201,490,4203,106
+LightGBM,0.8721,0.3712,0.7441,0.5938,0.0466,0.2809,0.6221,0.387,191,489,4204,116
+Random Forest,0.8703,0.3721,0.7405,0.5976,0.0474,0.288,0.6417,0.3976,197,487,4206,110
